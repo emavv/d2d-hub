@@ -1,0 +1,16 @@
+node_modules/
+*.sqlite*
+*.db
+*.zip
+*.bundle
+.env*
+*.tmp
+*.log
+service.json
+launch-result.json
+start-error-*.txt
+browser-profile-*/
+.desk-test-*/
+.open-test-*/
+data/
+backups/
